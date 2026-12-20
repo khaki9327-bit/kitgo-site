@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KitGo — Support &amp; Privacy / 技术支持与隐私</title>
+  <title>KitGo — Support &amp; Privacy</title>
   <meta name="description" content="Official support and legal information for KitGo (Pre-Workout Companion)." />
   <style>
     :root {
@@ -155,9 +155,9 @@
         <span>KitGo</span>
       </div>
       <nav class="lang-switcher" aria-label="Language switcher">
+        <button type="button" class="active" data-lang-btn="en" onclick="setLang('en')">English</button>
         <button type="button" data-lang-btn="zh-Hans" onclick="setLang('zh-Hans')">简体中文</button>
         <button type="button" data-lang-btn="zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
-        <button type="button" data-lang-btn="en" onclick="setLang('en')">English</button>
       </nav>
     </header>
 
@@ -213,7 +213,7 @@
       </div>
     </main>
 
-    <main data-locale="en">
+    <main data-locale="en" class="active">
       <div class="card">
         <h1>KitGo Support</h1>
         <p>A minimalist, local-first iOS pre-workout departure companion featuring Apple WeatherKit indoor/outdoor alerts, dynamic gear checklists, Lock Screen Live Activities, and departure reminders.</p>
@@ -246,13 +246,6 @@
       var queryLang = params.get('lang');
       if (queryLang === 'zh-Hans' || queryLang === 'zh-Hant' || queryLang === 'en') {
         return queryLang;
-      }
-      var navLang = (navigator.language || 'en').toLowerCase();
-      if (navLang.indexOf('zh-hant') === 0 || navLang.indexOf('zh-tw') === 0 || navLang.indexOf('zh-hk') === 0 || navLang.indexOf('zh-mo') === 0) {
-        return 'zh-Hant';
-      }
-      if (navLang.indexOf('zh') === 0) {
-        return 'zh-Hans';
       }
       return 'en';
     }
