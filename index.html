@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KitGo — Support &amp; Privacy / 技术支持与隐私</title>
+  <meta name="description" content="Official support and legal information for KitGo (Pre-Workout Companion)." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #515154;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #0071e3;
+      --pill-bg: rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #2997ff;
+        --pill-bg: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #0071e3, #5856d6);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+    }
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--pill-bg);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-switcher button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switcher button.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+    p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    p:last-child { margin-bottom: 0; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-secondary {
+      background: var(--pill-bg);
+      color: var(--text);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    li + li { margin-top: 6px; }
+    [data-locale] { display: none; }
+    [data-locale].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">K</span>
+        <span>KitGo</span>
+      </div>
+      <nav class="lang-switcher" aria-label="Language switcher">
+        <button type="button" data-lang-btn="zh-Hans" onclick="setLang('zh-Hans')">简体中文</button>
+        <button type="button" data-lang-btn="zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button type="button" data-lang-btn="en" onclick="setLang('en')">English</button>
+      </nav>
+    </header>
+
+    <main data-locale="zh-Hans">
+      <div class="card">
+        <h1>KitGo（出发伴侣）技术支持</h1>
+        <p>极简、本地优先的 iOS 运动出发前 1–2 小时准备助手：基于 Apple WeatherKit 的智能室内/室外天气预警、动态打包清单、锁屏实时活动与出发提醒。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="./privacy.html?lang=zh-Hans">查看隐私政策</a>
+          <a class="btn btn-secondary" href="mailto:khaki9327@gmail.com?subject=KitGo%20Support">邮件联系支持</a>
+          <a class="btn btn-secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">使用条款 (EULA)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>常见问题</h2>
+        <ul>
+          <li><strong>天气无法刷新怎么办？</strong> 请确认已在系统设置中授予 KitGo“使用期间定位”权限，或在创建运动计划时手动选择具体场地坐标。</li>
+          <li><strong>如何恢复已购买的 KitGo Pro？</strong> 在应用内打开 Pro 页面点击“恢复购买”，系统将通过当前 Apple ID 自动恢复权益。</li>
+          <li><strong>数据是否会上传至开发者服务器？</strong> 不会。数据默认仅存设备本地，开启 iCloud 同步后仅同步至您个人 Apple 私有 CloudKit 数据库。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>联系开发者</h2>
+        <p>如有使用问题、Bug 反馈或功能建议，欢迎发送邮件至 <a href="mailto:khaki9327@gmail.com">khaki9327@gmail.com</a>，我们通常会在 1–2 个工作日内回复。</p>
+      </div>
+    </main>
+
+    <main data-locale="zh-Hant">
+      <div class="card">
+        <h1>KitGo（出發伴侶）技術支援</h1>
+        <p>極簡、本機優先的 iOS 運動出發前 1–2 小時準備助手：結合 Apple WeatherKit 的室內/室外智慧天氣預警、動態打包清單、鎖定畫面即時動態與出發提醒。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="./privacy.html?lang=zh-Hant">檢視隱私權政策</a>
+          <a class="btn btn-secondary" href="mailto:khaki9327@gmail.com?subject=KitGo%20Support">寄信聯絡支援</a>
+          <a class="btn btn-secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">使用條款 (EULA)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>常見問題</h2>
+        <ul>
+          <li><strong>天氣無法更新怎麼辦？</strong> 請確認已在系統設定中允許 KitGo「使用期間定位」，或在建立運動計畫時手動選擇場地座標。</li>
+          <li><strong>如何回復已購買的 KitGo Pro？</strong> 在 App 內開啟 Pro 頁面並點擊「回復購買」，系統會透過目前登入的 Apple ID 自動回復權益。</li>
+          <li><strong>資料是否會上傳到開發者伺服器？</strong> 不會。資料預設僅儲存於裝置本機，開啟 iCloud 同步後僅傳輸至您個人的私有 CloudKit 資料庫。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>聯絡開發者</h2>
+        <p>如有任何問題、錯誤回報或功能建議，請寄信至 <a href="mailto:khaki9327@gmail.com">khaki9327@gmail.com</a>。</p>
+      </div>
+    </main>
+
+    <main data-locale="en">
+      <div class="card">
+        <h1>KitGo Support</h1>
+        <p>A minimalist, local-first iOS pre-workout departure companion featuring Apple WeatherKit indoor/outdoor alerts, dynamic gear checklists, Lock Screen Live Activities, and departure reminders.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="./privacy.html?lang=en">Read Privacy Policy</a>
+          <a class="btn btn-secondary" href="mailto:khaki9327@gmail.com?subject=KitGo%20Support">Contact Support</a>
+          <a class="btn btn-secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (EULA)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+        <ul>
+          <li><strong>Weather isn't refreshing?</strong> Make sure Location Access ("While Using the App") is enabled in iOS Settings, or select a specific venue when creating your session.</li>
+          <li><strong>How do I restore KitGo Pro?</strong> Open the Pro screen in KitGo and tap "Restore Purchases" using the same Apple ID.</li>
+          <li><strong>Is my data sent to a developer server?</strong> No. Everything stays local by default, and optional iCloud Sync uses only your personal private Apple CloudKit database.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Contact Developer</h2>
+        <p>For support, bug reports, or feature requests, email <a href="mailto:khaki9327@gmail.com">khaki9327@gmail.com</a>.</p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function resolveInitialLang() {
+      var params = new URLSearchParams(window.location.search);
+      var queryLang = params.get('lang');
+      if (queryLang === 'zh-Hans' || queryLang === 'zh-Hant' || queryLang === 'en') {
+        return queryLang;
+      }
+      var navLang = (navigator.language || 'en').toLowerCase();
+      if (navLang.indexOf('zh-hant') === 0 || navLang.indexOf('zh-tw') === 0 || navLang.indexOf('zh-hk') === 0 || navLang.indexOf('zh-mo') === 0) {
+        return 'zh-Hant';
+      }
+      if (navLang.indexOf('zh') === 0) {
+        return 'zh-Hans';
+      }
+      return 'en';
+    }
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      var sections = document.querySelectorAll('[data-locale]');
+      sections.forEach(function (el) {
+        el.classList.toggle('active', el.getAttribute('data-locale') === lang);
+      });
+      var buttons = document.querySelectorAll('[data-lang-btn]');
+      buttons.forEach(function (btn) {
+        btn.classList.toggle('active', btn.getAttribute('data-lang-btn') === lang);
+      });
+    }
+
+    setLang(resolveInitialLang());
+  </script>
+</body>
+</html>

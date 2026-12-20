@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KitGo — Privacy Policy / 隐私政策</title>
+  <meta name="description" content="KitGo (Pre-Workout Companion) Privacy Policy — Local-first, zero backend, zero tracking." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #515154;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #0071e3;
+      --badge-bg: rgba(0, 113, 227, 0.1);
+      --badge-text: #0071e3;
+      --pill-bg: rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #2997ff;
+        --badge-bg: rgba(41, 151, 255, 0.16);
+        --badge-text: #64b5ff;
+        --pill-bg: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #0071e3, #5856d6);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+    }
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--pill-bg);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-switcher button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switcher button.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      gap: 14px;
+    }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+    section.card h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+    section.card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    section.card p + p {
+      margin-top: 8px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    [data-locale] { display: none; }
+    [data-locale].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./index.html">
+        <span class="brand-icon" aria-hidden="true">K</span>
+        <span>KitGo</span>
+      </a>
+      <nav class="lang-switcher" aria-label="Language switcher">
+        <button type="button" data-lang-btn="zh-Hans" onclick="setLang('zh-Hans')">简体中文</button>
+        <button type="button" data-lang-btn="zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button type="button" data-lang-btn="en" onclick="setLang('en')">English</button>
+      </nav>
+    </header>
+
+    <!-- Simplified Chinese -->
+    <main data-locale="zh-Hans">
+      <div class="hero">
+        <span class="badge">App Store 隐私声明：未收集数据</span>
+        <h1>KitGo 隐私政策</h1>
+        <div class="meta">生效日期：2026 年 12 月 20 日 · 适用应用：KitGo（出发伴侣 / Pre-Workout Companion）</div>
+        <p class="intro">KitGo 采用本地优先、零自建服务器架构，无需注册账号，也不包含任何第三方统计、分析或广告追踪 SDK。我们不会收集、出售或共享您的个人数据。</p>
+      </div>
+
+      <div class="grid">
+        <section class="card">
+          <h2>1. 本地优先的数据存储</h2>
+          <p>你的运动计划、装备打包清单、自定义模板与常用场地均默认保存在设备本地沙盒（及同 App Group 下的小组件共享容器）中，仅供设备端展示与倒计时提醒使用，不会上传至任何开发者服务器。</p>
+        </section>
+
+        <section class="card">
+          <h2>2. 位置信息与 Apple WeatherKit / MapKit</h2>
+          <p>在您明确授予“使用期间定位”权限或主动搜索、选择运动场地后，坐标仅在设备端用于实时向 Apple WeatherKit 请求出发前 1–2 小时天气预报，以及向 Apple MapKit / CoreLocation 执行地点搜索与逆地理编码。位置数据不会发送至或存储于任何开发者服务器，本地天气缓存仅短期留存于设备本地。</p>
+        </section>
+
+        <section class="card">
+          <h2>3. 可选的私有 iCloud 同步</h2>
+          <p>开启 KitGo Pro 的 iCloud 同步后，您的运动计划、清单、模板与场地数据仅通过您个人 Apple ID 绑定的 Apple 私有 CloudKit 数据库（Private Database）在您的多台设备间同步。开发者无法访问、读取或导出您的私有 iCloud 数据。</p>
+        </section>
+
+        <section class="card">
+          <h2>4. 设备端 Apple Intelligence</h2>
+          <p>在支持 Apple Intelligence 的设备上，出发简报与动态装备建议均由 Apple 设备端 Foundation Models 在本地完成推理生成，不会将您的清单或计划内容发送至任何第三方 AI 接口。</p>
+        </section>
+
+        <section class="card">
+          <h2>5. StoreKit 内购与 7 天免费试用</h2>
+          <p>所有买断交易、7 天免费试用与恢复购买均由 Apple StoreKit 2 直接处理，并在设备端完成加密签名验证。KitGo 不会收集或保存您的支付方式、账单地址或 Apple ID 信息。</p>
+        </section>
+
+        <section class="card">
+          <h2>6. 主动意见反馈与联系我们</h2>
+          <p>如果您通过应用内“意见反馈”功能主动向我们发送邮件，系统将唤起 iOS 邮件应用由您自行确认内容与发送（可自由选择是否附带应用版本、系统版本等基础诊断摘要）。此类邮件仅用于回复您的问题与改进产品，不会用于追踪或营销。</p>
+          <p>如有任何隐私问题或建议，请联系开发者：<a href="mailto:khaki9327@gmail.com">khaki9327@gmail.com</a>。</p>
+        </section>
+
+        <section class="card">
+          <h2>7. 政策更新</h2>
+          <p>如未来因新增功能需要调整隐私政策，我们将在此页面更新内容与生效日期。继续使用 KitGo 即表示您知悉最新隐私说明。</p>
+        </section>
+      </div>
+
+      <footer>
+        <span>© 2026 KitGo · Pre-Workout Companion</span>
+        <div class="footer-links">
+          <a href="./index.html">技术支持与首页</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple 标准使用条款 (EULA)</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Traditional Chinese -->
+    <main data-locale="zh-Hant">
+      <div class="hero">
+        <span class="badge">App Store 隱私權標示：未收集資料</span>
+        <h1>KitGo 隱私權政策</h1>
+        <div class="meta">生效日期：2026 年 12 月 20 日 · 適用應用：KitGo（出發伴侶 / Pre-Workout Companion）</div>
+        <p class="intro">KitGo 採用本機優先、零自建伺服器架構，無需註冊帳號，也不包含任何第三方統計、分析或廣告追蹤 SDK。我們不會收集、出售或共享您的個人資料。</p>
+      </div>
+
+      <div class="grid">
+        <section class="card">
+          <h2>1. 本機優先的資料儲存</h2>
+          <p>你的運動計畫、裝備打包清單、自訂模板與常用場地均預設儲存在裝置本機沙盒（及同 App Group 下的小工具共享容器）中，僅供裝置端顯示與倒數提醒使用，不會上傳至任何開發者伺服器。</p>
+        </section>
+
+        <section class="card">
+          <h2>2. 位置資訊與 Apple WeatherKit / MapKit</h2>
+          <p>在您明確授予「使用期間定位」權限或主動搜尋、選擇運動場地後，座標僅在裝置端用於即時向 Apple WeatherKit 請求出發前 1–2 小時天氣預報，以及向 Apple MapKit / CoreLocation 執行地點搜尋與反向地理編碼。位置資料不會傳送至或儲存於任何開發者伺服器。</p>
+        </section>
+
+        <section class="card">
+          <h2>3. 可選的私有 iCloud 同步</h2>
+          <p>開啟 KitGo Pro 的 iCloud 同步後，您的運動計畫、清單、模板與場地資料僅透過您個人 Apple ID 綁定的 Apple 私有 CloudKit 資料庫（Private Database）在您的裝置間同步，開發者無法存取或檢視。</p>
+        </section>
+
+        <section class="card">
+          <h2>4. 裝置端 Apple Intelligence</h2>
+          <p>在支援 Apple Intelligence 的裝置上，出發簡報與動態裝備建議皆由 Apple 裝置端 Foundation Models 在本機推論生成，不會將清單或計畫傳送到任何第三方 AI 介面。</p>
+        </section>
+
+        <section class="card">
+          <h2>5. StoreKit 內購與 7 天免費試用</h2>
+          <p>所有買斷交易、7 天免費試用與回復購買皆由 Apple StoreKit 2 直接處理，並在裝置端完成簽章驗證。KitGo 不會收集或保存您的付款方式或 Apple ID 資訊。</p>
+        </section>
+
+        <section class="card">
+          <h2>6. 主動意見回饋與聯絡我們</h2>
+          <p>若您透過應用內「意見回饋」功能主動寄送電子郵件，系統將開啟 iOS 郵件 App 由您自行確認內容後送出（可自由開關是否附加版本與裝置摘要）。郵件僅用於客服回覆與產品改進。</p>
+          <p>如有任何隱私權疑問，請聯絡開發者：<a href="mailto:khaki9327@gmail.com">khaki9327@gmail.com</a>。</p>
+        </section>
+
+        <section class="card">
+          <h2>7. 政策更新</h2>
+          <p>若未來因新功能需要更新本隱私權政策，我們將在本頁同步更新內容與生效日期。</p>
+        </section>
+      </div>
+
+      <footer>
+        <span>© 2026 KitGo · Pre-Workout Companion</span>
+        <div class="footer-links">
+          <a href="./index.html">技術支援與首頁</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple 標準使用條款 (EULA)</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- English -->
+    <main data-locale="en">
+      <div class="hero">
+        <span class="badge">App Store Privacy Label: Data Not Collected</span>
+        <h1>KitGo Privacy Policy</h1>
+        <div class="meta">Effective Date: December 20, 2026 · App: KitGo (Pre-Workout Companion)</div>
+        <p class="intro">KitGo is built local-first with zero custom servers, zero user accounts, and zero third-party analytics or ad tracking SDKs. We do not collect, sell, or share your personal data.</p>
+      </div>
+
+      <div class="grid">
+        <section class="card">
+          <h2>1. Local-First Data Storage</h2>
+          <p>Your workout sessions, packing checklists, custom templates, and saved venues are stored locally on your device inside the app's sandbox and shared App Group container (for Live Activities and widgets). This data is never uploaded to any developer-operated server.</p>
+        </section>
+
+        <section class="card">
+          <h2>2. Location &amp; Apple WeatherKit / MapKit</h2>
+          <p>When you grant "When In Use" location permission or search/select a venue, coordinates are used solely on-device to request real-time hourly forecasts from Apple WeatherKit and venue search or reverse geocoding from Apple MapKit / CoreLocation. Your location is never sent to or stored on any developer server.</p>
+        </section>
+
+        <section class="card">
+          <h2>3. Optional Private iCloud Sync</h2>
+          <p>When KitGo Pro iCloud Sync is enabled, your sessions, checklists, templates, and saved venues sync directly through your personal private Apple CloudKit database tied to your Apple ID. The developer has no access to your private iCloud data.</p>
+        </section>
+
+        <section class="card">
+          <h2>4. On-Device Apple Intelligence</h2>
+          <p>On supported devices, pre-departure smart briefs and gear suggestions run locally using Apple's on-device Foundation Models without transmitting your checklists or plans to any third-party AI API.</p>
+        </section>
+
+        <section class="card">
+          <h2>5. StoreKit Purchases &amp; 7-Day Free Trial</h2>
+          <p>All lifetime purchases, 7-day free trials, and purchase restorations are processed and cryptographically verified directly on-device via Apple StoreKit 2. KitGo does not collect or store payment details or Apple ID credentials.</p>
+        </section>
+
+        <section class="card">
+          <h2>6. Voluntary Email Feedback &amp; Contact</h2>
+          <p>If you choose to contact us via the in-app Feedback screen, iOS opens your system Mail composer so you can review and edit the message before sending (including an optional toggle for basic app/OS diagnostic info). Emails are used solely to respond to your inquiry and improve KitGo.</p>
+          <p>Questions about this policy? Contact the developer at <a href="mailto:khaki9327@gmail.com">khaki9327@gmail.com</a>.</p>
+        </section>
+
+        <section class="card">
+          <h2>7. Policy Updates</h2>
+          <p>We may update this Privacy Policy if future features require changes. Any updates will be published on this page with a revised effective date.</p>
+        </section>
+      </div>
+
+      <footer>
+        <span>© 2026 KitGo · Pre-Workout Companion</span>
+        <div class="footer-links">
+          <a href="./index.html">Support &amp; Home</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard Terms of Use (EULA)</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function resolveInitialLang() {
+      var params = new URLSearchParams(window.location.search);
+      var queryLang = params.get('lang');
+      if (queryLang === 'zh-Hans' || queryLang === 'zh-Hant' || queryLang === 'en') {
+        return queryLang;
+      }
+      var navLang = (navigator.language || 'en').toLowerCase();
+      if (navLang.indexOf('zh-hant') === 0 || navLang.indexOf('zh-tw') === 0 || navLang.indexOf('zh-hk') === 0 || navLang.indexOf('zh-mo') === 0) {
+        return 'zh-Hant';
+      }
+      if (navLang.indexOf('zh') === 0) {
+        return 'zh-Hans';
+      }
+      return 'en';
+    }
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      var sections = document.querySelectorAll('[data-locale]');
+      sections.forEach(function (el) {
+        el.classList.toggle('active', el.getAttribute('data-locale') === lang);
+      });
+      var buttons = document.querySelectorAll('[data-lang-btn]');
+      buttons.forEach(function (btn) {
+        btn.classList.toggle('active', btn.getAttribute('data-lang-btn') === lang);
+      });
+    }
+
+    setLang(resolveInitialLang());
+  </script>
+</body>
+</html>
